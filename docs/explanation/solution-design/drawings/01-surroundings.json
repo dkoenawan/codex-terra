@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "What surrounds Codex Terra",
+    "locale": "en",
+    "output": "01-surroundings.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": {
+          "label": "People"
+        },
+        "backend": {
+          "label": "This project"
+        },
+        "external": {
+          "label": "Already there"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "id": "d",
+      "type": "frontend",
+      "label": "Daniel",
+      "icon": "none",
+      "pos": [
+        40,
+        60
+      ],
+      "size": [
+        170,
+        60
+      ],
+      "sublabel": "Author"
+    },
+    {
+      "id": "c",
+      "type": "external",
+      "label": "Claude agents",
+      "icon": "none",
+      "pos": [
+        340,
+        60
+      ],
+      "size": [
+        200,
+        60
+      ],
+      "sublabel": "Chat, Design, Code"
+    },
+    {
+      "id": "g",
+      "type": "external",
+      "label": "GitHub",
+      "icon": "none",
+      "pos": [
+        680,
+        60
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "Repository, Actions"
+    },
+    {
+      "id": "t",
+      "type": "backend",
+      "label": "Codex Terra",
+      "icon": "none",
+      "pos": [
+        680,
+        250
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "The Great Archive"
+    },
+    {
+      "id": "r",
+      "type": "frontend",
+      "label": "Readers",
+      "icon": "none",
+      "pos": [
+        340,
+        250
+      ],
+      "size": [
+        200,
+        60
+      ],
+      "sublabel": "Anyone with the link"
+    }
+  ],
+  "connections": [
+    {
+      "id": "d-c",
+      "from": "d",
+      "to": "c",
+      "label": "decides"
+    },
+    {
+      "id": "c-g",
+      "from": "c",
+      "to": "g",
+      "label": "propose"
+    },
+    {
+      "id": "g-t",
+      "from": "g",
+      "to": "t",
+      "label": "publishes",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "r-t",
+      "from": "r",
+      "to": "t",
+      "label": "read",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "d-g",
+      "from": "d",
+      "to": "g",
+      "label": "merges",
+      "fromSide": "top",
+      "toSide": "top",
+      "via": [
+        [
+          125,
+          20
+        ],
+        [
+          775,
+          20
+        ]
+      ]
+    }
+  ]
+}

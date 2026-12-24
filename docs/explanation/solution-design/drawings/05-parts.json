@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "The parts of Codex Terra",
+    "locale": "en",
+    "output": "05-parts.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "backend": {
+          "label": "Built into the site"
+        },
+        "frontend": {
+          "label": "Runs in the browser"
+        },
+        "external": {
+          "label": "Already there"
+        },
+        "database": {
+          "label": "Planned"
+        }
+      }
+    },
+    "repository": {
+      "url": "https://github.com/dkoenawan/codex-terra",
+      "revision": "c95968b76b4380030a7d280f064b95c64a40ff0c"
+    }
+  },
+  "components": [
+    {
+      "id": "data",
+      "type": "backend",
+      "label": "Content",
+      "icon": "none",
+      "pos": [
+        30,
+        60
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "src/data, T1",
+      "sources": [
+        {
+          "path": "src/data/schools.ts"
+        },
+        {
+          "path": "src/data/domains.ts"
+        }
+      ]
+    },
+    {
+      "id": "css",
+      "type": "backend",
+      "label": "Design system",
+      "icon": "none",
+      "pos": [
+        30,
+        200
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "codex.css, T2",
+      "sources": [
+        {
+          "path": "src/styles/codex.css"
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "backend",
+      "label": "Pages",
+      "icon": "none",
+      "pos": [
+        330,
+        130
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "Astro, T3",
+      "sources": [
+        {
+          "path": "src/pages/index.astro"
+        },
+        {
+          "path": "src/layouts/CodexLayout.astro"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "type": "external",
+      "label": "GitHub Pages",
+      "icon": "none",
+      "pos": [
+        650,
+        130
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "T4",
+      "sources": [
+        {
+          "path": ".github/workflows/deploy.yml"
+        }
+      ]
+    },
+    {
+      "id": "js",
+      "type": "frontend",
+      "label": "Page scripts",
+      "icon": "none",
+      "pos": [
+        330,
+        290
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "quiz, map, effects, T5",
+      "sources": [
+        {
+          "path": "src/scripts/quiz.ts"
+        },
+        {
+          "path": "src/scripts/atlas-map.ts"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "type": "frontend",
+      "label": "Map engine",
+      "icon": "none",
+      "pos": [
+        650,
+        290
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "stand-in, T6",
+      "sources": [
+        {
+          "path": "public/atlas/atlas-core.js"
+        },
+        {
+          "path": "public/atlas/atlas-render.js"
+        }
+      ]
+    },
+    {
+      "id": "py",
+      "type": "database",
+      "label": "Python engine",
+      "icon": "none",
+      "pos": [
+        650,
+        450
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "planned, T7"
+    }
+  ],
+  "connections": [
+    {
+      "id": "data-pages",
+      "from": "data",
+      "to": "pages",
+      "label": "copy",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "css-pages",
+      "from": "css",
+      "to": "pages",
+      "label": "styles",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "pages-host",
+      "from": "pages",
+      "to": "host",
+      "label": "deploys",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "pages-js",
+      "from": "pages",
+      "to": "js",
+      "label": "load",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "js-map",
+      "from": "js",
+      "to": "map",
+      "label": "calls",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "py-map",
+      "from": "py",
+      "to": "map",
+      "label": "replaces",
+      "fromSide": "top",
+      "toSide": "bottom",
+      "variant": "dashed"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Claude Design decides the look",
+      "wraps": [
+        "css"
+      ],
+      "pad": 20
+    }
+  ]
+}

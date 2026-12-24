@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "F2. Find your school",
+    "locale": "en",
+    "output": "04-find-your-school.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "a",
+      "type": "frontend",
+      "label": "Answer",
+      "icon": "none",
+      "pos": [
+        30,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "six questions"
+    },
+    {
+      "id": "b",
+      "type": "external",
+      "label": "Total",
+      "icon": "none",
+      "pos": [
+        195,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the weights"
+    },
+    {
+      "id": "c",
+      "type": "frontend",
+      "label": "Read",
+      "icon": "none",
+      "pos": [
+        360,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the result"
+    },
+    {
+      "id": "d",
+      "type": "external",
+      "label": "Show",
+      "icon": "none",
+      "pos": [
+        525,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the full entry"
+    }
+  ],
+  "connections": [
+    {
+      "id": "a-b",
+      "from": "a",
+      "to": "b",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "b-c",
+      "from": "b",
+      "to": "c",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "c-d",
+      "from": "c",
+      "to": "d",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "c-a",
+      "from": "c",
+      "to": "a",
+      "label": "begin anew",
+      "fromSide": "top",
+      "toSide": "top",
+      "variant": "dashed",
+      "via": [
+        [
+          455,
+          5
+        ],
+        [
+          125,
+          5
+        ]
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Reader",
+      "wraps": [
+        "a",
+        "c"
+      ],
+      "pad": 20
+    },
+    {
+      "kind": "region",
+      "label": "Site",
+      "wraps": [
+        "b",
+        "d"
+      ],
+      "pad": 20
+    }
+  ]
+}
