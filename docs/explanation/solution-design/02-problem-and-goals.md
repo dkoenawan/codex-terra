@@ -1,16 +1,18 @@
 # 2. Problem, goals and constraints
 
-**The project starts from a vision more than a problem: somewhere to build a world creatively, and to use skills in simulation and code while doing it.** Where something is invented, such as magic, it has to work as a system.
+**The project starts from a vision more than a problem: somewhere to build a world creatively, and to use skills in simulation and code while doing it.** Where something is invented, such as magic, it has to work as a system. It is a library to play around with, so most of it is judged by eye.
 
 | | Goal | How to check it |
 |---|---|---|
-| **G1** | A creative outlet: build out the world, book by book | Not agreed yet |
-| **G2** | Put simulation and worldbuilding-in-code skills to use | Not agreed yet |
+| **G1** | A creative outlet: build out the world, book by book | Daniel reviews it and is happy with it |
+| **G2** | Put simulation and worldbuilding-in-code skills to use | Daniel reviews it and is happy with it |
 | **G3** | One fixed map of the world, the same for every reader | The site shows one map, made from a recorded seed (proposed) |
 
 It will not:
 
-- Not agreed yet
+- Be a game
+- Be a wiki that others can edit
+- Make maps for other people's worlds
 
 ## Constraints
 
