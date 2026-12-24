@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "F4. Add to the world",
+    "locale": "en",
+    "output": "04-add-to-the-world.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "a",
+      "type": "frontend",
+      "label": "Raise",
+      "icon": "none",
+      "pos": [
+        30,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "an idea"
+    },
+    {
+      "id": "b",
+      "type": "external",
+      "label": "Offer",
+      "icon": "none",
+      "pos": [
+        195,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "options (Project)"
+    },
+    {
+      "id": "c",
+      "type": "frontend",
+      "label": "Decide",
+      "icon": "none",
+      "pos": [
+        360,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the approach"
+    },
+    {
+      "id": "d",
+      "type": "external",
+      "label": "Design",
+      "icon": "none",
+      "pos": [
+        525,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "and build"
+    },
+    {
+      "id": "e",
+      "type": "frontend",
+      "label": "Review",
+      "icon": "none",
+      "pos": [
+        690,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "and merge"
+    },
+    {
+      "id": "f",
+      "type": "external",
+      "label": "Publish",
+      "icon": "none",
+      "pos": [
+        855,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the site"
+    }
+  ],
+  "connections": [
+    {
+      "id": "a-b",
+      "from": "a",
+      "to": "b",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "b-c",
+      "from": "b",
+      "to": "c",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "c-d",
+      "from": "c",
+      "to": "d",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "d-e",
+      "from": "d",
+      "to": "e",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "e-f",
+      "from": "e",
+      "to": "f",
+      "fromSide": "right",
+      "toSide": "top"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Author",
+      "wraps": [
+        "a",
+        "c",
+        "e"
+      ],
+      "pad": 20
+    },
+    {
+      "kind": "region",
+      "label": "Claude agents and GitHub",
+      "wraps": [
+        "b",
+        "d",
+        "f"
+      ],
+      "pad": 20
+    }
+  ]
+}

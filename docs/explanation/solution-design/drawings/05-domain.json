@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "The world's three groundings",
+    "locale": "en",
+    "output": "05-domain.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "backend": {
+          "label": "In the world today"
+        },
+        "database": {
+          "label": "Planned"
+        }
+      }
+    },
+    "repository": {
+      "url": "https://github.com/dkoenawan/codex-terra",
+      "revision": "c95968b76b4380030a7d280f064b95c64a40ff0c"
+    }
+  },
+  "components": [
+    {
+      "id": "p",
+      "type": "backend",
+      "label": "Physics",
+      "icon": "none",
+      "pos": [
+        60,
+        60
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "sublabel": "land and climate",
+      "sources": [
+        {
+          "path": "public/atlas/atlas-core.js"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "type": "backend",
+      "label": "Magic system",
+      "icon": "none",
+      "pos": [
+        420,
+        60
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "sublabel": "schools and Winds",
+      "sources": [
+        {
+          "path": "src/data/triads.ts"
+        },
+        {
+          "path": "src/data/schools.ts"
+        },
+        {
+          "path": "public/atlas/atlas-core.js"
+        }
+      ]
+    },
+    {
+      "id": "w",
+      "type": "database",
+      "label": "What-ifs",
+      "icon": "none",
+      "pos": [
+        240,
+        230
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "sublabel": "planned"
+    }
+  ],
+  "connections": [
+    {
+      "id": "p-m",
+      "from": "p",
+      "to": "m",
+      "label": "stirs",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "w-p",
+      "from": "w",
+      "to": "p",
+      "label": "rare dated change",
+      "fromSide": "left",
+      "toSide": "bottom",
+      "variant": "dashed"
+    }
+  ]
+}

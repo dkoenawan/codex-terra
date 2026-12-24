@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "F3. Survey a world",
+    "locale": "en",
+    "output": "04-survey-a-world.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "components": [
+    {
+      "id": "a",
+      "type": "frontend",
+      "label": "Choose",
+      "icon": "none",
+      "pos": [
+        30,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "a seed, or roll"
+    },
+    {
+      "id": "b",
+      "type": "external",
+      "label": "Derive",
+      "icon": "none",
+      "pos": [
+        195,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the world"
+    },
+    {
+      "id": "c",
+      "type": "frontend",
+      "label": "Read",
+      "icon": "none",
+      "pos": [
+        360,
+        50
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "the map"
+    },
+    {
+      "id": "d",
+      "type": "external",
+      "label": "Redraw",
+      "icon": "none",
+      "pos": [
+        525,
+        210
+      ],
+      "size": [
+        190,
+        60
+      ],
+      "sublabel": "or name a hex"
+    }
+  ],
+  "connections": [
+    {
+      "id": "a-b",
+      "from": "a",
+      "to": "b",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "b-c",
+      "from": "b",
+      "to": "c",
+      "fromSide": "right",
+      "toSide": "bottom"
+    },
+    {
+      "id": "c-d",
+      "from": "c",
+      "to": "d",
+      "fromSide": "right",
+      "toSide": "top"
+    },
+    {
+      "id": "d-c",
+      "from": "d",
+      "to": "c",
+      "label": "keep looking",
+      "fromSide": "left",
+      "toSide": "bottom",
+      "variant": "dashed"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Reader",
+      "wraps": [
+        "a",
+        "c"
+      ],
+      "pad": 20
+    },
+    {
+      "kind": "region",
+      "label": "Site",
+      "wraps": [
+        "b",
+        "d"
+      ],
+      "pad": 20
+    }
+  ]
+}
