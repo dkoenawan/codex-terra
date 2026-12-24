@@ -23,6 +23,7 @@ Risks, assumptions, issues and dependencies. Decisions are in [08-decisions.md](
 - The repository has no tests.
 - "Kinesis" is a placeholder name. "Motus" is the other candidate.
 - What the backend on the VM should do first is not decided.
+- What counts as a what-if, and how one is recorded, is not designed yet.
 
 ## Dependencies
 

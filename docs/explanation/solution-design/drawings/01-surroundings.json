@@ -25,7 +25,7 @@
     {
       "id": "d",
       "type": "frontend",
-      "label": "Daniel",
+      "label": "Author",
       "icon": "none",
       "pos": [
         40,
@@ -35,7 +35,7 @@
         170,
         60
       ],
-      "sublabel": "Author"
+      "sublabel": "Decides"
     },
     {
       "id": "c",
@@ -50,7 +50,7 @@
         200,
         60
       ],
-      "sublabel": "Chat, Design, Code"
+      "sublabel": "Project, Design, Code"
     },
     {
       "id": "g",

@@ -28,7 +28,7 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 | **F1.3** | Open a full entry without leaving the page | T1, T5 |
 | **F1.4** | Publish what has been merged | T4 |
 
-**Also meets:** N1, N4, N6. **Patterns:** P1, P2, P3.
+**Also meets:** N1, N4, N6. **Patterns:** P4, P5.
 
 ### F2. Find their school
 
@@ -45,7 +45,7 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 | **F2.2** | Name a first and a second school | T1, T5 |
 | **F2.3** | Lead from the result to the school's full entry | T1, T5 |
 
-**Also meets:** N1, N4. **Patterns:** P2, P3.
+**Also meets:** N1, N4. **Patterns:** P5.
 
 ### F3. Survey a world
 
@@ -63,7 +63,7 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 | **F3.3** | Switch how terrain is drawn, and show or hide magic | T5, T6 |
 | **F3.4** | Name the biome, mana and position of a hex under the pointer ([not while magic shows as winds](09-raid.md#issues)) | T5, T6 |
 
-**Also meets:** N1, N3, N5. **Patterns:** P3, P4.
+**Also meets:** N1, N3, N5. **Patterns:** P1, P2.
 
 ### F4. Add to the world
 
@@ -71,7 +71,7 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="drawings/04-add-to-the-world-dark.svg">
-  <img alt="Daniel raises an idea, Claude Chat offers options, Daniel decides, Claude Design and Claude Code design and build it, Daniel reviews and merges, and the site is published." src="drawings/04-add-to-the-world-light.svg">
+  <img alt="The author raises an idea, Claude Project offers options, the author decides, Claude Design and Claude Code design and build it, the author reviews and merges, and the site is published." src="drawings/04-add-to-the-world-light.svg">
 </picture>
 
 | | It must | Also needs |
@@ -79,9 +79,9 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 | **F4.1** | Offer options with trade-offs before an approach is chosen | T8 |
 | **F4.2** | Leave the look to Claude Design and the build to Claude Code | T8 |
 | **F4.3** | Keep the docs and decisions true in the same pull request | T8, T9 |
-| **F4.4** | Publish only what Daniel merged | T4 |
+| **F4.4** | Publish only what the author merged | T4 |
 
-**Also meets:** N2, N6, N7. **Patterns:** P1, P2.
+**Also meets:** N2, N6, N7. **Patterns:** P1 to P5.
 
 ### F5. Fix the one map
 
@@ -89,4 +89,4 @@ Capabilities are grouped by domain, and every one works within the [constraints]
 
 Not built yet, so it has no journey. The plan is a local page over a Python engine that bakes the chosen world into the site (T7), as decided in [D7 to D10](08-decisions.md).
 
-**Also meets:** N3, N6.
+**Also meets:** N3, N6. **Patterns:** P1, P3.

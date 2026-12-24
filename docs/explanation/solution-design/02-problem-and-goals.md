@@ -4,8 +4,8 @@
 
 | | Goal | How to check it |
 |---|---|---|
-| **G1** | A creative outlet: build out the world, book by book | Daniel reviews it and is happy with it |
-| **G2** | Put simulation and worldbuilding-in-code skills to use | Daniel reviews it and is happy with it |
+| **G1** | A creative outlet: build out the world, book by book | The author reviews it and is happy with it |
+| **G2** | Put simulation and worldbuilding-in-code skills to use | The author reviews it and is happy with it |
 | **G3** | One fixed map of the world, the same for every reader | The site shows one map, made from a recorded seed (proposed) |
 
 It will not:
@@ -22,4 +22,4 @@ It will not:
 |---|---|
 | **C1** | One person's spare time, with no deadline |
 | **C2** | No paid services |
-| **C3** | The public site is static today. A backend is available on Daniel's shared VM, which other projects also use |
+| **C3** | The public site is static today. A backend is available on the author's shared VM, which other projects also use |

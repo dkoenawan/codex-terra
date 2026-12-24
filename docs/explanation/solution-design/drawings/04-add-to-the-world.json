@@ -39,7 +39,7 @@
         190,
         60
       ],
-      "sublabel": "options (Chat)"
+      "sublabel": "options (Project)"
     },
     {
       "id": "c",
@@ -142,7 +142,7 @@
   "boundaries": [
     {
       "kind": "region",
-      "label": "Daniel",
+      "label": "Author",
       "wraps": [
         "a",
         "c",

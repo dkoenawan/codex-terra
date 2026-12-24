@@ -451,7 +451,7 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         <rect width="100%" height="100%" fill="url(#grid)" />
 
         <!-- Boundaries (behind everything) -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Daniel" x="10" y="26" width="890" height="104" rx="12" class="c-region" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="0" data-composition-frame-label="Author" x="10" y="26" width="890" height="104" rx="12" class="c-region" stroke-width="1"/>
 
         <rect data-graph-role="structural-frame" data-composition-frame-kind="region" data-composition-frame-id="1" data-composition-frame-label="Claude agents and GitHub" x="175" y="186" width="890" height="104" rx="12" class="c-region" stroke-width="1"/>
 
@@ -478,24 +478,24 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         </g>
 
         <!-- Components -->
-        <g id="node-a" data-node-id="a" data-node-label="Raise" tabindex="0" role="button" aria-label="Focus Raise, an idea, Daniel" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="an idea" data-node-context="Daniel" data-node-card="">
-          <title>Raise · an idea · Daniel</title>
+        <g id="node-a" data-node-id="a" data-node-label="Raise" tabindex="0" role="button" aria-label="Focus Raise, an idea, Author" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="an idea" data-node-context="Author" data-node-card="">
+          <title>Raise · an idea · Author</title>
           <rect x="30" y="50" width="190" height="60" rx="8" class="c-mask"/>
           <rect x="30" y="50" width="190" height="60" rx="8" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="42" y="75.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Raise</text>
           <text data-detail="context" x="42" y="92" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="172">an idea</text>
         </g>
 
-        <g id="node-b" data-node-id="b" data-node-label="Offer" tabindex="0" role="button" aria-label="Focus Offer, options (Chat), Claude agents and GitHub" aria-pressed="false" data-node-kind="external" data-node-sublabel="options (Chat)" data-node-context="Claude agents and GitHub" data-node-card="">
-          <title>Offer · options (Chat) · Claude agents and GitHub</title>
+        <g id="node-b" data-node-id="b" data-node-label="Offer" tabindex="0" role="button" aria-label="Focus Offer, options (Project), Claude agents and GitHub" aria-pressed="false" data-node-kind="external" data-node-sublabel="options (Project)" data-node-context="Claude agents and GitHub" data-node-card="">
+          <title>Offer · options (Project) · Claude agents and GitHub</title>
           <rect x="195" y="210" width="190" height="60" rx="8" class="c-mask"/>
           <rect x="195" y="210" width="190" height="60" rx="8" class="c-external" data-animate="node" style="--step:1" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="207" y="235.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Offer</text>
-          <text data-detail="context" x="207" y="252" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="172">options (Chat)</text>
+          <text data-detail="context" x="207" y="252" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="172">options (Project)</text>
         </g>
 
-        <g id="node-c" data-node-id="c" data-node-label="Decide" tabindex="0" role="button" aria-label="Focus Decide, the approach, Daniel" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="the approach" data-node-context="Daniel" data-node-card="">
-          <title>Decide · the approach · Daniel</title>
+        <g id="node-c" data-node-id="c" data-node-label="Decide" tabindex="0" role="button" aria-label="Focus Decide, the approach, Author" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="the approach" data-node-context="Author" data-node-card="">
+          <title>Decide · the approach · Author</title>
           <rect x="360" y="50" width="190" height="60" rx="8" class="c-mask"/>
           <rect x="360" y="50" width="190" height="60" rx="8" class="c-frontend" data-animate="node" style="--step:2" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="372" y="75.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Decide</text>
@@ -510,8 +510,8 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
           <text data-detail="context" x="537" y="252" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="172">and build</text>
         </g>
 
-        <g id="node-e" data-node-id="e" data-node-label="Review" tabindex="0" role="button" aria-label="Focus Review, and merge, Daniel" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="and merge" data-node-context="Daniel" data-node-card="">
-          <title>Review · and merge · Daniel</title>
+        <g id="node-e" data-node-id="e" data-node-label="Review" tabindex="0" role="button" aria-label="Focus Review, and merge, Author" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="and merge" data-node-context="Author" data-node-card="">
+          <title>Review · and merge · Author</title>
           <rect x="690" y="50" width="190" height="60" rx="8" class="c-mask"/>
           <rect x="690" y="50" width="190" height="60" rx="8" class="c-frontend" data-animate="node" style="--step:4" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="702" y="75.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="172">Review</text>
@@ -534,9 +534,9 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
 
 
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
-        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Daniel">
+        <g data-graph-role="structural-frame-label" data-composition-frame-id="0" data-composition-frame-kind="region" data-composition-frame-label="Author">
           <rect data-graph-role="structural-frame-label-mask" x="14" y="30" width="42.4" height="16" rx="3" class="c-mask"/>
-          <text data-boundary-label="" x="18" y="43" class="t-cloud" font-size="9" font-weight="600">Daniel</text>
+          <text data-boundary-label="" x="18" y="43" class="t-cloud" font-size="9" font-weight="600">Author</text>
         </g>
 
         <g data-graph-role="structural-frame-label" data-composition-frame-id="1" data-composition-frame-kind="region" data-composition-frame-label="Claude agents and GitHub">
